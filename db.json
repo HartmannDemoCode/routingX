@@ -1,0 +1,76 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "title": "Mountain Lake",
+      "description": "A calm mountain lake surrounded by rugged peaks.",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mountain%20lake.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Beautiful Mountain Valley and Lake",
+      "description": "A wide alpine valley with a lake framed by mountains.",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beautiful%20mountain%20valley%20and%20lake%20landscape.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Mountain Veniaminof Black Lake",
+      "description": "A dramatic volcanic mountain landscape with a dark lake in the foreground.",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mountain%20Veniaminof%20black%20lake%20landscape.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Autumn Lake Reflection",
+      "description": "Autumn foliage reflected in a still lake at Stone Mountain.",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Scenic%20view%20of%20lake%20in%20fall%20with%20autumn%20foliage%20reflected%20in%20lake%20at%20stone%20mountain.jpg"
+    },
+    {
+      "id": 5,
+      "title": "River in the Mountains",
+      "description": "A broad river winding through a mountainous landscape.",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landscape%20big%20river%20in%20mountains.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Aerial Reserve Lakes",
+      "description": "An aerial view of lakes and surrounding natural reserve terrain.",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20photography%20of%20national%20reserve%20lakes.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Wetland with Mountains",
+      "description": "A wetland landscape with mountains rising in the background.",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Image%20of%20wetland%20landscape%20with%20mountains%20in%20the%20background.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Desert Landscape",
+      "description": "A desert scene from Arches National Park in Utah.",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Desert%20Landscape.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Desert Panorama",
+      "description": "A wide panoramic desert landscape under open sky.",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Desert%20panorama%20landscape.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Forest Waterfalls",
+      "description": "Waterfalls flowing through a forested landscape in Virginia.",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Waterfalls-forest-landscape%20-%20Virginia%20-%20ForestWander.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Triberg Waterfall",
+      "description": "A lush landscape centered on the Triberg Waterfall in Germany.",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Triberg%20Waterfall%20Germany.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Erawan Forest Waterfall",
+      "description": "A tropical forest waterfall scene from Erawan National Park in Thailand.",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20beautiful%20waterfalls%20with%20big%20old%20tree%20hiding%20in%20the%20deep%20forest%20at%20Erawan%20National%20Park%2C%20Kanchanaburi%20province%2C%20Thailand.jpg"
+    }
+  ]
+}
