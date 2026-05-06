@@ -5,12 +5,14 @@ import { NotFound, ShowName, UpdateName, Details, Protected, AdminPage, ImageDet
 import './index.css'
 import App from './App.jsx'
 import ImageList from './components/imageList/ImageList.jsx'
+import Login from './components/login/Login.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<App />}>
+          <Route path="login" element={<Login />} />
           <Route path="imagelist" element={<ImageList />} />
             <Route path="imagelist/:id" element={<ImageDetails/>} />
           <Route path="showname" element={<ShowName/>} />
