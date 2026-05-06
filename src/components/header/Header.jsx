@@ -1,11 +1,11 @@
-import { NavLink } from 'react-router'
+import { NavLink, Link } from 'react-router'
 import './header.css'
 
 const menuItems = [
 	{ label: 'Image list', to: '/imagelist' },
-	{ label: 'Item 2', to: '/item-2' },
-	{ label: 'Item 3', to: '/item-3' },
-	{ label: 'Item 4', to: '/item-4' },
+	{ label: 'show name', to: '/showname' },
+	{ label: 'update name', to: 'updatename' },
+	{ label: 'reader', to: '/reader' },
 ]
 
 function Header() {
