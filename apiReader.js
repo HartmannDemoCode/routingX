@@ -11,6 +11,7 @@ export async function login(credentials){
   const {token, username} = await response.json();
   localStorage.setItem("jwt",token);
   console.log(token, username);
+  return {username};
 }
 
 export async function getData(url){

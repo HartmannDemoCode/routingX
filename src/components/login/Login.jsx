@@ -1,14 +1,17 @@
 import { useState } from "react";
 import {login, getData} from '../../../apiReader'
+import { useOutletContext } from "react-router";
 const Login = () => {
     const [formInput, setFormInput] = useState({username:'',password:''})
+    const { setUser  } = useOutletContext();
     const handleChange = (evt) => {
         const {name, value} = evt.target;
         setFormInput({...formInput, [name]:value})
     }
-    const handleSubmit = (evt) => {
+    const handleSubmit = async (evt) => {
         evt.preventDefault();
-        login(formInput);
+        const user = await login(formInput);
+        setUser(user);
     }
 
     return (
@@ -19,6 +22,7 @@ const Login = () => {
             <button type="submit">Login</button>
         </form>
         <button onClick={()=>getData("auth/userprotected")}>get data</button>
+        
         </>
     );
 };

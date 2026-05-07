@@ -7,9 +7,10 @@ import Login from './components/login/Login'
 
 function App() {
   const [userName, setUserName] = useState("Holger")
-  const [images, setImages] = useState([])
+  const [images, setImages] = useState([]);
   const [error, setError] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [user, setUser] = useState({username:''});
 
   useEffect(() => {
     getImages()
@@ -27,9 +28,9 @@ function App() {
   // TODO: add a Protected page and route that requires "authentication" (can be just a boolean flag in state) to access
   return (
     <>
-      <Header />
+      <Header user={user}/>
       <main className="app-content">
-        <Outlet context={{userName, setUserName, images}}/>
+        <Outlet context={{userName, setUserName, images, setUser}}/>
       </main>
     </>
   )
