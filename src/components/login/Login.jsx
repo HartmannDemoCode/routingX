@@ -1,5 +1,5 @@
 import { useState } from "react";
-import {login} from '../../../apiReader'
+import {login, getData} from '../../../apiReader'
 const Login = () => {
     const [formInput, setFormInput] = useState({username:'',password:''})
     const handleChange = (evt) => {
@@ -18,6 +18,7 @@ const Login = () => {
             <input type="text" name="password" value={formInput.password} onChange={handleChange} placeholder="enter password"/>
             <button type="submit">Login</button>
         </form>
+        <button onClick={()=>getData("auth/userprotected")}>get data</button>
         </>
     );
 };
