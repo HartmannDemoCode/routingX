@@ -1,5 +1,17 @@
 const BASE_URL = 'http://localhost:3001/images'
+const BACKEND_URL = 'http://localhost:7070/api'
 
+
+export async function login(credentials){
+  // const {username, password} = credentials;
+  const response = await fetch(BACKEND_URL+'/auth/login', {method: "POST", body: JSON.stringify(credentials)});
+  if(!response.ok){
+    throw Error("could not login")
+  }
+  const {token, username} = await response.json();
+  localStorage.setItem("jwt",token);
+  console.log(token, username);
+}
 /**
  * GET /images — fetch all images
  */

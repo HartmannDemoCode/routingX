@@ -6,6 +6,7 @@ const menuItems = [
 	{ label: 'show name', to: '/showname' },
 	{ label: 'update name', to: 'updatename' },
 	{ label: 'reader', to: '/reader' },
+	{ label: 'login', to: '/login' },
 ]
 
 function Header() {

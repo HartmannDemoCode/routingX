@@ -3,6 +3,7 @@ import { useState, useEffect } from 'react'
 import './App.css';
 import Header from './components/header/Header';
 import { getImages } from '../apiReader.js';
+import Login from './components/login/Login'
 
 function App() {
   const [userName, setUserName] = useState("Holger")
