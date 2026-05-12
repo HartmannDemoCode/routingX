@@ -1,5 +1,6 @@
 const BASE_URL = 'http://localhost:3001/images'
 
+
 /**
  * GET /images — fetch all images
  */
